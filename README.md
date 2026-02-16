@@ -19,4 +19,5 @@ Example:
 
 ## Contents
 
-Contains 200 SMS gateway entries for carriers worldwide, alphabetically sorted by carrier name.
+Contains 231 SMS gateway entries for carriers worldwide, alphabetically sorted by carrier name.
+\n> [!CAUTION]\n> **Important Note:** Several major carriers (including AT\&T and Verizon) have announced plans to phase out or significantly restrict public email-to-SMS/MMS gateways starting in 2025. Reliability for these services may decrease over time.
