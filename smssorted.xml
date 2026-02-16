@@ -5,8 +5,16 @@
     <sms_gateway>sms.3rivers.net</sms_gateway>
   </carrier>
   <carrier>
-    <name>AT&amp;T Wireless</name>
-    <sms_gateway>mobile.att.net</sms_gateway>
+    <name>Aio Wireless</name>
+    <sms_gateway>mms.aiowireless.net</sms_gateway>
+  </carrier>
+  <carrier>
+    <name>Alaska Communications</name>
+    <sms_gateway>msg.acsalaska.com</sms_gateway>
+  </carrier>
+  <carrier>
+    <name>Alltel</name>
+    <sms_gateway>alltelmessage.com</sms_gateway>
   </carrier>
   <carrier>
     <name>AllTel</name>
@@ -15,10 +23,6 @@
   <carrier>
     <name>Alltel PCS</name>
     <sms_gateway>message.alltel.com</sms_gateway>
-  </carrier>
-  <carrier>
-    <name>Alltel</name>
-    <sms_gateway>alltelmessage.com</sms_gateway>
   </carrier>
   <carrier>
     <name>Andhra Pradesh Airtel</name>
@@ -33,8 +37,16 @@
     <sms_gateway>archwireless.net</sms_gateway>
   </carrier>
   <carrier>
-    <name>BPL mobile</name>
-    <sms_gateway>bplmobile.com</sms_gateway>
+    <name>AT&amp;T MMS</name>
+    <sms_gateway>mms.att.net</sms_gateway>
+  </carrier>
+  <carrier>
+    <name>AT&amp;T SMS</name>
+    <sms_gateway>txt.att.net</sms_gateway>
+  </carrier>
+  <carrier>
+    <name>AT&amp;T Wireless</name>
+    <sms_gateway>mobile.att.net</sms_gateway>
   </carrier>
   <carrier>
     <name>BeeLine (Moscow)</name>
@@ -61,6 +73,10 @@
     <sms_gateway>txt.bellmobility.ca</sms_gateway>
   </carrier>
   <carrier>
+    <name>Bell Mobility (Canada)</name>
+    <sms_gateway>txt.bell.ca</sms_gateway>
+  </carrier>
+  <carrier>
     <name>Bell South</name>
     <sms_gateway>blsdcs.net</sms_gateway>
   </carrier>
@@ -81,24 +97,20 @@
     <sms_gateway>sms.bluecell.com</sms_gateway>
   </carrier>
   <carrier>
-    <name>CZECH EuroTel</name>
-    <sms_gateway>sms.eurotel.cz</sms_gateway>
+    <name>Boost Mobile MMS</name>
+    <sms_gateway>myboostmobile.com</sms_gateway>
   </carrier>
   <carrier>
-    <name>CZECH Paegas</name>
-    <sms_gateway>sms.paegas.cz</sms_gateway>
+    <name>Boost Mobile SMS</name>
+    <sms_gateway>sms.myboostmobile.com</sms_gateway>
+  </carrier>
+  <carrier>
+    <name>BPL mobile</name>
+    <sms_gateway>bplmobile.com</sms_gateway>
   </carrier>
   <carrier>
     <name>Celcom (Malaysia)</name>
     <sms_gateway>sms.celcom.com.my</sms_gateway>
-  </carrier>
-  <carrier>
-    <name>Cellular One East Cost</name>
-    <sms_gateway>phone.cellone.net</sms_gateway>
-  </carrier>
-  <carrier>
-    <name>Cellular One South West</name>
-    <sms_gateway>swmsg.com</sms_gateway>
   </carrier>
   <carrier>
     <name>Cellular One</name>
@@ -121,12 +133,32 @@
     <sms_gateway>sbcemail.com</sms_gateway>
   </carrier>
   <carrier>
+    <name>Cellular One East Cost</name>
+    <sms_gateway>phone.cellone.net</sms_gateway>
+  </carrier>
+  <carrier>
+    <name>Cellular One South West</name>
+    <sms_gateway>swmsg.com</sms_gateway>
+  </carrier>
+  <carrier>
     <name>Cellular South</name>
     <sms_gateway>csouth1.com</sms_gateway>
   </carrier>
   <carrier>
+    <name>Centennial Wireless</name>
+    <sms_gateway>cwemail.com</sms_gateway>
+  </carrier>
+  <carrier>
     <name>CenturyTel</name>
     <sms_gateway>messaging.centurytel.net</sms_gateway>
+  </carrier>
+  <carrier>
+    <name>Chariton Valley Wireless</name>
+    <sms_gateway>sms.cvalley.net</sms_gateway>
+  </carrier>
+  <carrier>
+    <name>Chat Mobility</name>
+    <sms_gateway>mail.msgsender.com</sms_gateway>
   </carrier>
   <carrier>
     <name>Chennai RPG Cellular</name>
@@ -161,8 +193,28 @@
     <sms_gateway>sms.comviq.se</sms_gateway>
   </carrier>
   <carrier>
+    <name>Consumer Cellular</name>
+    <sms_gateway>mailmymobile.net</sms_gateway>
+  </carrier>
+  <carrier>
     <name>Corr Wireless Communications</name>
     <sms_gateway>corrwireless.net</sms_gateway>
+  </carrier>
+  <carrier>
+    <name>Cricket MMS</name>
+    <sms_gateway>mms.cricketwireless.net</sms_gateway>
+  </carrier>
+  <carrier>
+    <name>Cricket SMS</name>
+    <sms_gateway>sms.cricketwireless.net</sms_gateway>
+  </carrier>
+  <carrier>
+    <name>CZECH EuroTel</name>
+    <sms_gateway>sms.eurotel.cz</sms_gateway>
+  </carrier>
+  <carrier>
+    <name>CZECH Paegas</name>
+    <sms_gateway>sms.paegas.cz</sms_gateway>
   </carrier>
   <carrier>
     <name>D1 De TeMobil</name>
@@ -171,10 +223,6 @@
   <carrier>
     <name>D2 Mannesmann Mobilefunk</name>
     <sms_gateway>d2-message.de</sms_gateway>
-  </carrier>
-  <carrier>
-    <name>DT T-Mobile</name>
-    <sms_gateway>t-mobile-sms.de</sms_gateway>
   </carrier>
   <carrier>
     <name>Delhi Airtel</name>
@@ -197,16 +245,24 @@
     <sms_gateway>mobile.cellularone.com</sms_gateway>
   </carrier>
   <carrier>
+    <name>DT T-Mobile</name>
+    <sms_gateway>t-mobile-sms.de</sms_gateway>
+  </carrier>
+  <carrier>
     <name>E-Plus (Germany)</name>
     <sms_gateway>eplus.de</sms_gateway>
   </carrier>
   <carrier>
-    <name>EMT</name>
-    <sms_gateway>sms.emt.ee</sms_gateway>
-  </carrier>
-  <carrier>
     <name>Edge Wireless</name>
     <sms_gateway>sms.edgewireless.com</sms_gateway>
+  </carrier>
+  <carrier>
+    <name>EE (UK)</name>
+    <sms_gateway>ee.co.uk</sms_gateway>
+  </carrier>
+  <carrier>
+    <name>EMT</name>
+    <sms_gateway>sms.emt.ee</sms_gateway>
   </carrier>
   <carrier>
     <name>Escotel</name>
@@ -241,12 +297,8 @@
     <sms_gateway>fido.ca</sms_gateway>
   </carrier>
   <carrier>
-    <name>GTE</name>
-    <sms_gateway>airmessage.net</sms_gateway>
-  </carrier>
-  <carrier>
-    <name>GTE</name>
-    <sms_gateway>messagealert.com</sms_gateway>
+    <name>Fido (Canada)</name>
+    <sms_gateway>fido.ca</sms_gateway>
   </carrier>
   <carrier>
     <name>Georgea geocell</name>
@@ -271,6 +323,18 @@
   <carrier>
     <name>Golden Telecom(Kiev,Ukraine)</name>
     <sms_gateway>sms.gt.kiev.ua</sms_gateway>
+  </carrier>
+  <carrier>
+    <name>Google Fi (Project Fi) SMS &amp; MMS</name>
+    <sms_gateway>msg.fi.google.com</sms_gateway>
+  </carrier>
+  <carrier>
+    <name>GTE</name>
+    <sms_gateway>airmessage.net</sms_gateway>
+  </carrier>
+  <carrier>
+    <name>GTE</name>
+    <sms_gateway>messagealert.com</sms_gateway>
   </carrier>
   <carrier>
     <name>Gujarat Airtel</name>
@@ -337,16 +401,16 @@
     <sms_gateway>airtelkol.com</sms_gateway>
   </carrier>
   <carrier>
-    <name>Kyivstar (Kiev Ukraine only)</name>
-    <sms_gateway>sms.kyivstar.net</sms_gateway>
+    <name>Koodo Mobile (Canada)</name>
+    <sms_gateway>msg.koodomobile.com</sms_gateway>
   </carrier>
   <carrier>
     <name>Kyivstar</name>
     <sms_gateway>smsmail.lmt.lv</sms_gateway>
   </carrier>
   <carrier>
-    <name>LMT</name>
-    <sms_gateway>smsmail.lmt.lv</sms_gateway>
+    <name>Kyivstar (Kiev Ukraine only)</name>
+    <sms_gateway>sms.kyivstar.net</sms_gateway>
   </carrier>
   <carrier>
     <name>Latvia Baltcom GSM</name>
@@ -357,16 +421,8 @@
     <sms_gateway>sms.tele2.lv</sms_gateway>
   </carrier>
   <carrier>
-    <name>MCI Phone</name>
-    <sms_gateway>mci.com</sms_gateway>
-  </carrier>
-  <carrier>
-    <name>MTC</name>
-    <sms_gateway>sms.mts.ru</sms_gateway>
-  </carrier>
-  <carrier>
-    <name>MTN (South Africa only )</name>
-    <sms_gateway>sms.co.za</sms_gateway>
+    <name>LMT</name>
+    <sms_gateway>smsmail.lmt.lv</sms_gateway>
   </carrier>
   <carrier>
     <name>Madhya Pradesh Airtel</name>
@@ -389,6 +445,10 @@
     <sms_gateway>text.mtsmobility.com</sms_gateway>
   </carrier>
   <carrier>
+    <name>MCI Phone</name>
+    <sms_gateway>mci.com</sms_gateway>
+  </carrier>
+  <carrier>
     <name>Meteor</name>
     <sms_gateway>mymeteor.ie</sms_gateway>
   </carrier>
@@ -401,20 +461,20 @@
     <sms_gateway>mymetropcs.com</sms_gateway>
   </carrier>
   <carrier>
-    <name>MiWorld ( Singapore)</name>
-    <sms_gateway>m1.com.sg</sms_gateway>
-  </carrier>
-  <carrier>
-    <name>MiWorld</name>
-    <sms_gateway>m1.com.sg</sms_gateway>
-  </carrier>
-  <carrier>
     <name>Microcell</name>
     <sms_gateway>fido.ca</sms_gateway>
   </carrier>
   <carrier>
     <name>Midwest Wireless</name>
     <sms_gateway>clearlydigital.com</sms_gateway>
+  </carrier>
+  <carrier>
+    <name>MiWorld</name>
+    <sms_gateway>m1.com.sg</sms_gateway>
+  </carrier>
+  <carrier>
+    <name>MiWorld ( Singapore)</name>
+    <sms_gateway>m1.com.sg</sms_gateway>
   </carrier>
   <carrier>
     <name>Mobilecomm</name>
@@ -445,6 +505,14 @@
     <sms_gateway>correo.movistar.net</sms_gateway>
   </carrier>
   <carrier>
+    <name>MTC</name>
+    <sms_gateway>sms.mts.ru</sms_gateway>
+  </carrier>
+  <carrier>
+    <name>MTN (South Africa only )</name>
+    <sms_gateway>sms.co.za</sms_gateway>
+  </carrier>
+  <carrier>
     <name>Mumbai BPL Mobile</name>
     <sms_gateway>bplmobile.com</sms_gateway>
   </carrier>
@@ -455,10 +523,6 @@
   <carrier>
     <name>NBTel</name>
     <sms_gateway>wirefree.informe.ca</sms_gateway>
-  </carrier>
-  <carrier>
-    <name>NPI Wireless</name>
-    <sms_gateway>npiwireless.com</sms_gateway>
   </carrier>
   <carrier>
     <name>Netcom GSM (Norway)</name>
@@ -473,8 +537,16 @@
     <sms_gateway>nextel.com.br</sms_gateway>
   </carrier>
   <carrier>
+    <name>NPI Wireless</name>
+    <sms_gateway>npiwireless.com</sms_gateway>
+  </carrier>
+  <carrier>
     <name>Ntelos</name>
     <sms_gateway>pcs.ntelos.com</sms_gateway>
+  </carrier>
+  <carrier>
+    <name>O2 (UK)</name>
+    <sms_gateway>o2imail.co.uk</sms_gateway>
   </carrier>
   <carrier>
     <name>Omnipoint</name>
@@ -493,12 +565,16 @@
     <sms_gateway>sms.optimus.pt</sms_gateway>
   </carrier>
   <carrier>
-    <name>Orange - NL / Dutchtone</name>
-    <sms_gateway>sms.orange.nl</sms_gateway>
-  </carrier>
-  <carrier>
     <name>Orange</name>
     <sms_gateway>orange.net</sms_gateway>
+  </carrier>
+  <carrier>
+    <name>Orange (France)</name>
+    <sms_gateway>orange.fr</sms_gateway>
+  </carrier>
+  <carrier>
+    <name>Orange - NL / Dutchtone</name>
+    <sms_gateway>sms.orange.nl</sms_gateway>
   </carrier>
   <carrier>
     <name>Oskar</name>
@@ -509,12 +585,12 @@
     <sms_gateway>sms.luxgsm.lu</sms_gateway>
   </carrier>
   <carrier>
-    <name>PCS One</name>
-    <sms_gateway>pcsone.net</sms_gateway>
-  </carrier>
-  <carrier>
     <name>Pacific Bell</name>
     <sms_gateway>pacbellpcs.net</sms_gateway>
+  </carrier>
+  <carrier>
+    <name>PCS One</name>
+    <sms_gateway>pcsone.net</sms_gateway>
   </carrier>
   <carrier>
     <name>Pioneer / Enid Cellular</name>
@@ -557,23 +633,31 @@
     <sms_gateway>airtelmail.com</sms_gateway>
   </carrier>
   <carrier>
+    <name>Qwest</name>
+    <sms_gateway>qwestmp.com</sms_gateway>
+  </carrier>
+  <carrier>
     <name>Qwest Wireless</name>
     <sms_gateway>qwestmp.com</sms_gateway>
   </carrier>
   <carrier>
-    <name>Qwest</name>
-    <sms_gateway>qwestmp.com</sms_gateway>
+    <name>Republic Wireless SMS</name>
+    <sms_gateway>text.republicwireless.com</sms_gateway>
   </carrier>
   <carrier>
     <name>Riga LMT</name>
     <sms_gateway>smsmail.lmt.lv</sms_gateway>
   </carrier>
   <carrier>
-    <name>Rogers AT&amp;T Wireless</name>
+    <name>Rogers</name>
     <sms_gateway>pcs.rogers.com</sms_gateway>
   </carrier>
   <carrier>
-    <name>Rogers</name>
+    <name>Rogers (Canada)</name>
+    <sms_gateway>pcs.rogers.com</sms_gateway>
+  </carrier>
+  <carrier>
+    <name>Rogers AT&amp;T Wireless</name>
     <sms_gateway>pcs.rogers.com</sms_gateway>
   </carrier>
   <carrier>
@@ -581,20 +665,28 @@
     <sms_gateway>typetalk.ruralcellular.com</sms_gateway>
   </carrier>
   <carrier>
-    <name>SCS-900</name>
-    <sms_gateway>scs-900.ru</sms_gateway>
-  </carrier>
-  <carrier>
-    <name>SFR France</name>
-    <sms_gateway>sfr.fr</sms_gateway>
-  </carrier>
-  <carrier>
     <name>Safaricom</name>
     <sms_gateway>safaricomsms.com</sms_gateway>
   </carrier>
   <carrier>
+    <name>SaskTel (Canada)</name>
+    <sms_gateway>sms.sasktel.com</sms_gateway>
+  </carrier>
+  <carrier>
     <name>Satelindo GSM</name>
     <sms_gateway>satelindogsm.com</sms_gateway>
+  </carrier>
+  <carrier>
+    <name>SCS-900</name>
+    <sms_gateway>scs-900.ru</sms_gateway>
+  </carrier>
+  <carrier>
+    <name>SFR (France)</name>
+    <sms_gateway>sfr.fr</sms_gateway>
+  </carrier>
+  <carrier>
+    <name>SFR France</name>
+    <sms_gateway>sfr.fr</sms_gateway>
   </carrier>
   <carrier>
     <name>Simobile (Slovenia)</name>
@@ -609,16 +701,24 @@
     <sms_gateway>email.swbw.com</sms_gateway>
   </carrier>
   <carrier>
-    <name>Sprint PCS</name>
-    <sms_gateway>messaging.sprintpcs.com</sms_gateway>
-  </carrier>
-  <carrier>
     <name>Sprint</name>
     <sms_gateway>sprintpaging.com</sms_gateway>
   </carrier>
   <carrier>
+    <name>Sprint PCS</name>
+    <sms_gateway>messaging.sprintpcs.com</sms_gateway>
+  </carrier>
+  <carrier>
     <name>SprintPCS</name>
     <sms_gateway>messaging.sprintpcs.com</sms_gateway>
+  </carrier>
+  <carrier>
+    <name>StraightTalk MMS</name>
+    <sms_gateway>mypixmessages.com</sms_gateway>
+  </carrier>
+  <carrier>
+    <name>StraightTalk SMS</name>
+    <sms_gateway>vtext.com</sms_gateway>
   </carrier>
   <carrier>
     <name>Sunrise Mobile</name>
@@ -653,14 +753,6 @@
     <sms_gateway>tmomail.net</sms_gateway>
   </carrier>
   <carrier>
-    <name>TIM</name>
-    <sms_gateway>timnet.com</sms_gateway>
-  </carrier>
-  <carrier>
-    <name>TMN (Portugal)</name>
-    <sms_gateway>mail.tmn.pt</sms_gateway>
-  </carrier>
-  <carrier>
     <name>Tamil Nadu Aircel</name>
     <sms_gateway>airsms.com</sms_gateway>
   </carrier>
@@ -685,12 +777,12 @@
     <sms_gateway>posta.tim.it</sms_gateway>
   </carrier>
   <carrier>
-    <name>Telenor Mobil Norway</name>
-    <sms_gateway>mobilpost.com</sms_gateway>
-  </carrier>
-  <carrier>
     <name>Telenor</name>
     <sms_gateway>mobilpost.no</sms_gateway>
+  </carrier>
+  <carrier>
+    <name>Telenor Mobil Norway</name>
+    <sms_gateway>mobilpost.com</sms_gateway>
   </carrier>
   <carrier>
     <name>Telepak/Cellular South</name>
@@ -705,12 +797,40 @@
     <sms_gateway>msg.telus.com</sms_gateway>
   </carrier>
   <carrier>
+    <name>Telus (Canada)</name>
+    <sms_gateway>msg.telus.com</sms_gateway>
+  </carrier>
+  <carrier>
+    <name>TIM</name>
+    <sms_gateway>timnet.com</sms_gateway>
+  </carrier>
+  <carrier>
+    <name>Ting</name>
+    <sms_gateway>message.ting.com</sms_gateway>
+  </carrier>
+  <carrier>
+    <name>TMN (Portugal)</name>
+    <sms_gateway>mail.tmn.pt</sms_gateway>
+  </carrier>
+  <carrier>
+    <name>Tracfone MMS</name>
+    <sms_gateway>mmst5.tracfone.com</sms_gateway>
+  </carrier>
+  <carrier>
     <name>Triton</name>
     <sms_gateway>tms.suncom.com</sms_gateway>
   </carrier>
   <carrier>
     <name>UMC GSM</name>
     <sms_gateway>sms.umc.com.ua</sms_gateway>
+  </carrier>
+  <carrier>
+    <name>Unicel</name>
+    <sms_gateway>utext.com</sms_gateway>
+  </carrier>
+  <carrier>
+    <name>Uraltel</name>
+    <sms_gateway>sms.uraltel.ru</sms_gateway>
   </carrier>
   <carrier>
     <name>US Cellular</name>
@@ -729,16 +849,12 @@
     <sms_gateway>uswestdatamail.com</sms_gateway>
   </carrier>
   <carrier>
-    <name>Unicel</name>
-    <sms_gateway>utext.com</sms_gateway>
-  </carrier>
-  <carrier>
-    <name>Uraltel</name>
-    <sms_gateway>sms.uraltel.ru</sms_gateway>
-  </carrier>
-  <carrier>
     <name>Uttar Pradesh (West) Escotel</name>
     <sms_gateway>escotelmobile.com</sms_gateway>
+  </carrier>
+  <carrier>
+    <name>Verizon MMS (text &gt; 120)</name>
+    <sms_gateway>vzwpix.com</sms_gateway>
   </carrier>
   <carrier>
     <name>Verizon PCS</name>
@@ -749,12 +865,16 @@
     <sms_gateway>vtext.com</sms_gateway>
   </carrier>
   <carrier>
-    <name>Verizon MMS (text &gt; 120)</name>
-    <sms_gateway>vzwpix.com</sms_gateway>
-  </carrier>
-  <carrier>
     <name>Virgin Mobile</name>
     <sms_gateway>vmobl.com</sms_gateway>
+  </carrier>
+  <carrier>
+    <name>Virgin Mobile (Canada)</name>
+    <sms_gateway>vmobile.ca</sms_gateway>
+  </carrier>
+  <carrier>
+    <name>Vodafone (UK)</name>
+    <sms_gateway>vodafone.net</sms_gateway>
   </carrier>
   <carrier>
     <name>Vodafone Italy</name>
@@ -795,5 +915,13 @@
   <carrier>
     <name>Western Wireless</name>
     <sms_gateway>cellularonewest.com</sms_gateway>
+  </carrier>
+  <carrier>
+    <name>Xfinity Mobile MMS</name>
+    <sms_gateway>mypixmessages.com</sms_gateway>
+  </carrier>
+  <carrier>
+    <name>Xfinity Mobile SMS</name>
+    <sms_gateway>vtext.com</sms_gateway>
   </carrier>
 </sms_gateways>

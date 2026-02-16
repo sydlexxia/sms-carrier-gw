@@ -4,8 +4,16 @@
     "sms_gateway": "sms.3rivers.net"
   },
   {
-    "carrier_name": "AT&T Wireless",
-    "sms_gateway": "mobile.att.net"
+    "carrier_name": "Aio Wireless",
+    "sms_gateway": "mms.aiowireless.net"
+  },
+  {
+    "carrier_name": "Alaska Communications",
+    "sms_gateway": "msg.acsalaska.com"
+  },
+  {
+    "carrier_name": "Alltel",
+    "sms_gateway": "alltelmessage.com"
   },
   {
     "carrier_name": "AllTel",
@@ -14,10 +22,6 @@
   {
     "carrier_name": "Alltel PCS",
     "sms_gateway": "message.alltel.com"
-  },
-  {
-    "carrier_name": "Alltel",
-    "sms_gateway": "alltelmessage.com"
   },
   {
     "carrier_name": "Andhra Pradesh Airtel",
@@ -32,8 +36,16 @@
     "sms_gateway": "archwireless.net"
   },
   {
-    "carrier_name": "BPL mobile",
-    "sms_gateway": "bplmobile.com"
+    "carrier_name": "AT&T MMS",
+    "sms_gateway": "mms.att.net"
+  },
+  {
+    "carrier_name": "AT&T SMS",
+    "sms_gateway": "txt.att.net"
+  },
+  {
+    "carrier_name": "AT&T Wireless",
+    "sms_gateway": "mobile.att.net"
   },
   {
     "carrier_name": "BeeLine (Moscow)",
@@ -60,6 +72,10 @@
     "sms_gateway": "txt.bellmobility.ca"
   },
   {
+    "carrier_name": "Bell Mobility (Canada)",
+    "sms_gateway": "txt.bell.ca"
+  },
+  {
     "carrier_name": "Bell South",
     "sms_gateway": "blsdcs.net"
   },
@@ -80,24 +96,20 @@
     "sms_gateway": "sms.bluecell.com"
   },
   {
-    "carrier_name": "CZECH EuroTel",
-    "sms_gateway": "sms.eurotel.cz"
+    "carrier_name": "Boost Mobile MMS",
+    "sms_gateway": "myboostmobile.com"
   },
   {
-    "carrier_name": "CZECH Paegas",
-    "sms_gateway": "sms.paegas.cz"
+    "carrier_name": "Boost Mobile SMS",
+    "sms_gateway": "sms.myboostmobile.com"
+  },
+  {
+    "carrier_name": "BPL mobile",
+    "sms_gateway": "bplmobile.com"
   },
   {
     "carrier_name": "Celcom (Malaysia)",
     "sms_gateway": "sms.celcom.com.my"
-  },
-  {
-    "carrier_name": "Cellular One East Cost",
-    "sms_gateway": "phone.cellone.net"
-  },
-  {
-    "carrier_name": "Cellular One South West",
-    "sms_gateway": "swmsg.com"
   },
   {
     "carrier_name": "Cellular One",
@@ -120,12 +132,32 @@
     "sms_gateway": "sbcemail.com"
   },
   {
+    "carrier_name": "Cellular One East Cost",
+    "sms_gateway": "phone.cellone.net"
+  },
+  {
+    "carrier_name": "Cellular One South West",
+    "sms_gateway": "swmsg.com"
+  },
+  {
     "carrier_name": "Cellular South",
     "sms_gateway": "csouth1.com"
   },
   {
+    "carrier_name": "Centennial Wireless",
+    "sms_gateway": "cwemail.com"
+  },
+  {
     "carrier_name": "CenturyTel",
     "sms_gateway": "messaging.centurytel.net"
+  },
+  {
+    "carrier_name": "Chariton Valley Wireless",
+    "sms_gateway": "sms.cvalley.net"
+  },
+  {
+    "carrier_name": "Chat Mobility",
+    "sms_gateway": "mail.msgsender.com"
   },
   {
     "carrier_name": "Chennai RPG Cellular",
@@ -160,8 +192,28 @@
     "sms_gateway": "sms.comviq.se"
   },
   {
+    "carrier_name": "Consumer Cellular",
+    "sms_gateway": "mailmymobile.net"
+  },
+  {
     "carrier_name": "Corr Wireless Communications",
     "sms_gateway": "corrwireless.net"
+  },
+  {
+    "carrier_name": "Cricket MMS",
+    "sms_gateway": "mms.cricketwireless.net"
+  },
+  {
+    "carrier_name": "Cricket SMS",
+    "sms_gateway": "sms.cricketwireless.net"
+  },
+  {
+    "carrier_name": "CZECH EuroTel",
+    "sms_gateway": "sms.eurotel.cz"
+  },
+  {
+    "carrier_name": "CZECH Paegas",
+    "sms_gateway": "sms.paegas.cz"
   },
   {
     "carrier_name": "D1 De TeMobil",
@@ -170,10 +222,6 @@
   {
     "carrier_name": "D2 Mannesmann Mobilefunk",
     "sms_gateway": "d2-message.de"
-  },
-  {
-    "carrier_name": "DT T-Mobile",
-    "sms_gateway": "t-mobile-sms.de"
   },
   {
     "carrier_name": "Delhi Airtel",
@@ -196,16 +244,24 @@
     "sms_gateway": "mobile.cellularone.com"
   },
   {
+    "carrier_name": "DT T-Mobile",
+    "sms_gateway": "t-mobile-sms.de"
+  },
+  {
     "carrier_name": "E-Plus (Germany)",
     "sms_gateway": "eplus.de"
   },
   {
-    "carrier_name": "EMT",
-    "sms_gateway": "sms.emt.ee"
-  },
-  {
     "carrier_name": "Edge Wireless",
     "sms_gateway": "sms.edgewireless.com"
+  },
+  {
+    "carrier_name": "EE (UK)",
+    "sms_gateway": "ee.co.uk"
+  },
+  {
+    "carrier_name": "EMT",
+    "sms_gateway": "sms.emt.ee"
   },
   {
     "carrier_name": "Escotel",
@@ -240,12 +296,8 @@
     "sms_gateway": "fido.ca"
   },
   {
-    "carrier_name": "GTE",
-    "sms_gateway": "airmessage.net"
-  },
-  {
-    "carrier_name": "GTE",
-    "sms_gateway": "messagealert.com"
+    "carrier_name": "Fido (Canada)",
+    "sms_gateway": "fido.ca"
   },
   {
     "carrier_name": "Georgea geocell",
@@ -270,6 +322,18 @@
   {
     "carrier_name": "Golden Telecom(Kiev,Ukraine)",
     "sms_gateway": "sms.gt.kiev.ua"
+  },
+  {
+    "carrier_name": "Google Fi (Project Fi) SMS & MMS",
+    "sms_gateway": "msg.fi.google.com"
+  },
+  {
+    "carrier_name": "GTE",
+    "sms_gateway": "airmessage.net"
+  },
+  {
+    "carrier_name": "GTE",
+    "sms_gateway": "messagealert.com"
   },
   {
     "carrier_name": "Gujarat Airtel",
@@ -336,16 +400,16 @@
     "sms_gateway": "airtelkol.com"
   },
   {
-    "carrier_name": "Kyivstar (Kiev Ukraine only)",
-    "sms_gateway": "sms.kyivstar.net"
+    "carrier_name": "Koodo Mobile (Canada)",
+    "sms_gateway": "msg.koodomobile.com"
   },
   {
     "carrier_name": "Kyivstar",
     "sms_gateway": "smsmail.lmt.lv"
   },
   {
-    "carrier_name": "LMT",
-    "sms_gateway": "smsmail.lmt.lv"
+    "carrier_name": "Kyivstar (Kiev Ukraine only)",
+    "sms_gateway": "sms.kyivstar.net"
   },
   {
     "carrier_name": "Latvia Baltcom GSM",
@@ -356,16 +420,8 @@
     "sms_gateway": "sms.tele2.lv"
   },
   {
-    "carrier_name": "MCI Phone",
-    "sms_gateway": "mci.com"
-  },
-  {
-    "carrier_name": "MTC",
-    "sms_gateway": "sms.mts.ru"
-  },
-  {
-    "carrier_name": "MTN (South Africa only )",
-    "sms_gateway": "sms.co.za"
+    "carrier_name": "LMT",
+    "sms_gateway": "smsmail.lmt.lv"
   },
   {
     "carrier_name": "Madhya Pradesh Airtel",
@@ -388,6 +444,10 @@
     "sms_gateway": "text.mtsmobility.com"
   },
   {
+    "carrier_name": "MCI Phone",
+    "sms_gateway": "mci.com"
+  },
+  {
     "carrier_name": "Meteor",
     "sms_gateway": "mymeteor.ie"
   },
@@ -400,20 +460,20 @@
     "sms_gateway": "mymetropcs.com"
   },
   {
-    "carrier_name": "MiWorld ( Singapore)",
-    "sms_gateway": "m1.com.sg"
-  },
-  {
-    "carrier_name": "MiWorld",
-    "sms_gateway": "m1.com.sg"
-  },
-  {
     "carrier_name": "Microcell",
     "sms_gateway": "fido.ca"
   },
   {
     "carrier_name": "Midwest Wireless",
     "sms_gateway": "clearlydigital.com"
+  },
+  {
+    "carrier_name": "MiWorld",
+    "sms_gateway": "m1.com.sg"
+  },
+  {
+    "carrier_name": "MiWorld ( Singapore)",
+    "sms_gateway": "m1.com.sg"
   },
   {
     "carrier_name": "Mobilecomm",
@@ -444,6 +504,14 @@
     "sms_gateway": "correo.movistar.net"
   },
   {
+    "carrier_name": "MTC",
+    "sms_gateway": "sms.mts.ru"
+  },
+  {
+    "carrier_name": "MTN (South Africa only )",
+    "sms_gateway": "sms.co.za"
+  },
+  {
     "carrier_name": "Mumbai BPL Mobile",
     "sms_gateway": "bplmobile.com"
   },
@@ -454,10 +522,6 @@
   {
     "carrier_name": "NBTel",
     "sms_gateway": "wirefree.informe.ca"
-  },
-  {
-    "carrier_name": "NPI Wireless",
-    "sms_gateway": "npiwireless.com"
   },
   {
     "carrier_name": "Netcom GSM (Norway)",
@@ -472,8 +536,16 @@
     "sms_gateway": "nextel.com.br"
   },
   {
+    "carrier_name": "NPI Wireless",
+    "sms_gateway": "npiwireless.com"
+  },
+  {
     "carrier_name": "Ntelos",
     "sms_gateway": "pcs.ntelos.com"
+  },
+  {
+    "carrier_name": "O2 (UK)",
+    "sms_gateway": "o2imail.co.uk"
   },
   {
     "carrier_name": "Omnipoint",
@@ -492,12 +564,16 @@
     "sms_gateway": "sms.optimus.pt"
   },
   {
-    "carrier_name": "Orange - NL / Dutchtone",
-    "sms_gateway": "sms.orange.nl"
-  },
-  {
     "carrier_name": "Orange",
     "sms_gateway": "orange.net"
+  },
+  {
+    "carrier_name": "Orange (France)",
+    "sms_gateway": "orange.fr"
+  },
+  {
+    "carrier_name": "Orange - NL / Dutchtone",
+    "sms_gateway": "sms.orange.nl"
   },
   {
     "carrier_name": "Oskar",
@@ -508,12 +584,12 @@
     "sms_gateway": "sms.luxgsm.lu"
   },
   {
-    "carrier_name": "PCS One",
-    "sms_gateway": "pcsone.net"
-  },
-  {
     "carrier_name": "Pacific Bell",
     "sms_gateway": "pacbellpcs.net"
+  },
+  {
+    "carrier_name": "PCS One",
+    "sms_gateway": "pcsone.net"
   },
   {
     "carrier_name": "Pioneer / Enid Cellular",
@@ -556,23 +632,31 @@
     "sms_gateway": "airtelmail.com"
   },
   {
+    "carrier_name": "Qwest",
+    "sms_gateway": "qwestmp.com"
+  },
+  {
     "carrier_name": "Qwest Wireless",
     "sms_gateway": "qwestmp.com"
   },
   {
-    "carrier_name": "Qwest",
-    "sms_gateway": "qwestmp.com"
+    "carrier_name": "Republic Wireless SMS",
+    "sms_gateway": "text.republicwireless.com"
   },
   {
     "carrier_name": "Riga LMT",
     "sms_gateway": "smsmail.lmt.lv"
   },
   {
-    "carrier_name": "Rogers AT&T Wireless",
+    "carrier_name": "Rogers",
     "sms_gateway": "pcs.rogers.com"
   },
   {
-    "carrier_name": "Rogers",
+    "carrier_name": "Rogers (Canada)",
+    "sms_gateway": "pcs.rogers.com"
+  },
+  {
+    "carrier_name": "Rogers AT&T Wireless",
     "sms_gateway": "pcs.rogers.com"
   },
   {
@@ -580,20 +664,28 @@
     "sms_gateway": "typetalk.ruralcellular.com"
   },
   {
-    "carrier_name": "SCS-900",
-    "sms_gateway": "scs-900.ru"
-  },
-  {
-    "carrier_name": "SFR France",
-    "sms_gateway": "sfr.fr"
-  },
-  {
     "carrier_name": "Safaricom",
     "sms_gateway": "safaricomsms.com"
   },
   {
+    "carrier_name": "SaskTel (Canada)",
+    "sms_gateway": "sms.sasktel.com"
+  },
+  {
     "carrier_name": "Satelindo GSM",
     "sms_gateway": "satelindogsm.com"
+  },
+  {
+    "carrier_name": "SCS-900",
+    "sms_gateway": "scs-900.ru"
+  },
+  {
+    "carrier_name": "SFR (France)",
+    "sms_gateway": "sfr.fr"
+  },
+  {
+    "carrier_name": "SFR France",
+    "sms_gateway": "sfr.fr"
   },
   {
     "carrier_name": "Simobile (Slovenia)",
@@ -608,16 +700,24 @@
     "sms_gateway": "email.swbw.com"
   },
   {
-    "carrier_name": "Sprint PCS",
-    "sms_gateway": "messaging.sprintpcs.com"
-  },
-  {
     "carrier_name": "Sprint",
     "sms_gateway": "sprintpaging.com"
   },
   {
+    "carrier_name": "Sprint PCS",
+    "sms_gateway": "messaging.sprintpcs.com"
+  },
+  {
     "carrier_name": "SprintPCS",
     "sms_gateway": "messaging.sprintpcs.com"
+  },
+  {
+    "carrier_name": "StraightTalk MMS",
+    "sms_gateway": "mypixmessages.com"
+  },
+  {
+    "carrier_name": "StraightTalk SMS",
+    "sms_gateway": "vtext.com"
   },
   {
     "carrier_name": "Sunrise Mobile",
@@ -652,14 +752,6 @@
     "sms_gateway": "tmomail.net"
   },
   {
-    "carrier_name": "TIM",
-    "sms_gateway": "timnet.com"
-  },
-  {
-    "carrier_name": "TMN (Portugal)",
-    "sms_gateway": "mail.tmn.pt"
-  },
-  {
     "carrier_name": "Tamil Nadu Aircel",
     "sms_gateway": "airsms.com"
   },
@@ -684,12 +776,12 @@
     "sms_gateway": "posta.tim.it"
   },
   {
-    "carrier_name": "Telenor Mobil Norway",
-    "sms_gateway": "mobilpost.com"
-  },
-  {
     "carrier_name": "Telenor",
     "sms_gateway": "mobilpost.no"
+  },
+  {
+    "carrier_name": "Telenor Mobil Norway",
+    "sms_gateway": "mobilpost.com"
   },
   {
     "carrier_name": "Telepak/Cellular South",
@@ -704,12 +796,40 @@
     "sms_gateway": "msg.telus.com"
   },
   {
+    "carrier_name": "Telus (Canada)",
+    "sms_gateway": "msg.telus.com"
+  },
+  {
+    "carrier_name": "TIM",
+    "sms_gateway": "timnet.com"
+  },
+  {
+    "carrier_name": "Ting",
+    "sms_gateway": "message.ting.com"
+  },
+  {
+    "carrier_name": "TMN (Portugal)",
+    "sms_gateway": "mail.tmn.pt"
+  },
+  {
+    "carrier_name": "Tracfone MMS",
+    "sms_gateway": "mmst5.tracfone.com"
+  },
+  {
     "carrier_name": "Triton",
     "sms_gateway": "tms.suncom.com"
   },
   {
     "carrier_name": "UMC GSM",
     "sms_gateway": "sms.umc.com.ua"
+  },
+  {
+    "carrier_name": "Unicel",
+    "sms_gateway": "utext.com"
+  },
+  {
+    "carrier_name": "Uraltel",
+    "sms_gateway": "sms.uraltel.ru"
   },
   {
     "carrier_name": "US Cellular",
@@ -728,16 +848,12 @@
     "sms_gateway": "uswestdatamail.com"
   },
   {
-    "carrier_name": "Unicel",
-    "sms_gateway": "utext.com"
-  },
-  {
-    "carrier_name": "Uraltel",
-    "sms_gateway": "sms.uraltel.ru"
-  },
-  {
     "carrier_name": "Uttar Pradesh (West) Escotel",
     "sms_gateway": "escotelmobile.com"
+  },
+  {
+    "carrier_name": "Verizon MMS (text > 120)",
+    "sms_gateway": "vzwpix.com"
   },
   {
     "carrier_name": "Verizon PCS",
@@ -748,12 +864,16 @@
     "sms_gateway": "vtext.com"
   },
   {
-    "carrier_name": "Verizon MMS (text > 120)",
-    "sms_gateway": "vzwpix.com"
-  },
-  {
     "carrier_name": "Virgin Mobile",
     "sms_gateway": "vmobl.com"
+  },
+  {
+    "carrier_name": "Virgin Mobile (Canada)",
+    "sms_gateway": "vmobile.ca"
+  },
+  {
+    "carrier_name": "Vodafone (UK)",
+    "sms_gateway": "vodafone.net"
   },
   {
     "carrier_name": "Vodafone Italy",
@@ -794,5 +914,13 @@
   {
     "carrier_name": "Western Wireless",
     "sms_gateway": "cellularonewest.com"
+  },
+  {
+    "carrier_name": "Xfinity Mobile MMS",
+    "sms_gateway": "mypixmessages.com"
+  },
+  {
+    "carrier_name": "Xfinity Mobile SMS",
+    "sms_gateway": "vtext.com"
   }
 ]
